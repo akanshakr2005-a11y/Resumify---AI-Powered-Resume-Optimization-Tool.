@@ -1,0 +1,15 @@
+<svg width="520" height="360" viewBox="0 0 520 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="520" height="360" rx="28" fill="#FFF7ED"/>
+  <rect x="74" y="48" width="186" height="264" rx="16" fill="white" stroke="#FED7AA" stroke-width="3"/>
+  <rect x="102" y="82" width="92" height="13" rx="6.5" fill="#F97316"/>
+  <rect x="102" y="116" width="126" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="102" y="138" width="100" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="102" y="176" width="132" height="10" rx="5" fill="#FDBA74"/>
+  <rect x="102" y="202" width="106" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="102" y="224" width="120" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="316" y="86" width="112" height="112" rx="24" fill="#F97316"/>
+  <path d="M372 118v46" stroke="white" stroke-width="11" stroke-linecap="round"/>
+  <path d="M350 146l22 22 22-22" stroke="white" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="302" y="238" width="142" height="42" rx="21" fill="white" stroke="#FDBA74" stroke-width="3"/>
+  <text x="373" y="265" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#EA580C">Export PDF</text>
+</svg>
